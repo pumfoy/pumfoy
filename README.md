@@ -5,7 +5,7 @@ UI на Compose, тяжёлые части на Rust через JNI, сборк�
 
 | Проект | Что внутри | Статус |
 |---|---|---|
-| **[Claude Code для Android](https://github.com/degradatione-cloud/claude-code-android)** | Claude Code с десктопа: родные шрифты и палитра из `claude-desktop`, реальные инструменты `Bash/Read/Write/Edit/LS/Glob/Grep` на телефоне, режим работы через SSH к своему серверу, плавающая консоль логов, автообновление | `v1.0.4` |
+| **[Claude Code для Android](https://github.com/degradatione-cloud/claude-code-android)** | Claude Code с десктопа: родные шрифты и палитра из `claude-desktop`, реальные инструменты `Bash/Read/Write/Edit/LS/Glob/Grep` на телефоне, режим работы через SSH к своему серверу, плавающая консоль логов, автообновление | `v1.1.0` |
 | **[Photoshop для Android](https://github.com/degradatione-cloud/photoshop-android)** | Интерфейс Photoshop: слои и режимы наложения, кисть/ластик/заливка/текст/кроп, эффекты с живыми превью, 1600 пресетов, плагины-эффекты `.json`, импорт и экспорт настоящего PSD (Rust-ядро PhotoCraft) | `v0.4.0` |
 
 ## Как это устроено
