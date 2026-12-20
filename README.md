@@ -1,18 +1,36 @@
-# Небольшие проекты для портирования
+![pumfoy — Android, graphics and audio](assets/midnight.png)
 
-Порты десктопных приложений на Android — не «вайб-клоны ради скринов», а рабочие сборки:
-UI на Compose, тяжёлые части на Rust через JNI, сборка и релизы в GitHub Actions, обновление внутри приложения.
+I build Android apps for things I usually do at a desk. My favorite design problem is fitting a whole workspace onto a phone and still leaving room for your fingers.
 
-| Проект | Что внутри | Статус |
-|---|---|---|
-| **[Claude Code для Android](https://github.com/degradatione-cloud/claude-code-android)** | Claude Code с десктопа: родные шрифты и палитра из `claude-desktop`, реальные инструменты `Bash/Read/Write/Edit/LS/Glob/Grep` на телефоне, режим работы через SSH к своему серверу, плавающая консоль логов, автообновление | `v1.1.0` |
-| **[Photoshop для Android](https://github.com/degradatione-cloud/photoshop-android)** | Интерфейс Photoshop: слои и режимы наложения, кисть/ластик/заливка/текст/кроп, эффекты с живыми превью, 1600 пресетов, плагины-эффекты `.json`, импорт и экспорт настоящего PSD (Rust-ядро PhotoCraft) | `v0.4.0` |
+**Kotlin** · **Jetpack Compose** · **Rust** · **JNI** · **GLSL**
 
-## Как это устроено
+## On my phone
 
-- **UI** — Kotlin + Jetpack Compose, всё под маленький экран: тач-таргеты 34–44 dp, векторные иконки, пружинные анимации.
-- **Ядро** — Rust-крейты (`photocraft-psd`) собираются `cargo-ndk` в `jniLibs`, общение через тонкий JNI-мост.
-- **CI** — GitHub Actions: Rust-сборка под `arm64-v8a`/`x86_64`, офф-девайс тест парсера, Robolectric-смоук композиции, подписанный release APK и релиз с автообновлением.
-- **Приватность** — ни ключей, ни телеметрии в APK: проверено сканированием dex/so/resources и истории коммитов.
+**[Claude Code for Android](https://github.com/degradatione-cloud/claude-code-android)** &nbsp; · &nbsp; [![Latest release](https://img.shields.io/github/v/release/degradatione-cloud/claude-code-android?label=release&color=9ce9dc&labelColor=252b50)](https://github.com/degradatione-cloud/claude-code-android/releases/latest)  
+Work with files, run shell commands and switch to a remote machine over SSH. A floating console keeps the logs in sight.
 
-Оба приложения ставятся сайдлоадом (`minSdk 35`), друг другу не мешают — разные пакеты.
+**[Photoshop for Android](https://github.com/degradatione-cloud/photoshop-android)** &nbsp; · &nbsp; [![Latest release](https://img.shields.io/github/v/release/degradatione-cloud/photoshop-android?label=release&color=9ce9dc&labelColor=252b50)](https://github.com/degradatione-cloud/photoshop-android/releases/latest)  
+Paint on layers, preview effects and save the result as a PSD. A Rust library handles PSD files locally.
+
+**[TouchDesigner for Android](https://github.com/degradatione-cloud/touchdesigner-android)**  
+Wire image operators together and watch the result change as GLSL shaders feed one frame into the next.
+
+**[FL Studio for Android](https://github.com/degradatione-cloud/fl-studio-android)**  
+Tap in a beat, tune the synths and export the mix as a WAV file.
+
+<sub>Independent projects inspired by desktop apps. Unofficial and unaffiliated with the original vendors.</sub>
+
+<br>
+
+![Side quests — shaders, synths and tools](assets/side-quests.png)
+
+| Project | What I built |
+| :--- | :--- |
+| **[MD3UI](https://github.com/degradatione-cloud/MD3UI)** | Minecraft menus with Material 3 Expressive colors and spring animations. |
+| **[CardSynth](https://github.com/degradatione-cloud/cardsynth)** | A pocket synthesizer that runs on the M5Stack Cardputer-Adv. |
+| **[Moodfold](https://github.com/degradatione-cloud/moodfold)** | A poster generator that sets the type locally on a canvas. |
+| **[Paper Cinema](https://github.com/degradatione-cloud/paper-cinema)** | A tool that turns a story idea into a printable four-panel comic. |
+
+![Animated audio waveform](assets/wave.svg)
+
+<p align="center"><a href="https://github.com/degradatione-cloud?tab=repositories">Browse all repositories →</a></p>
